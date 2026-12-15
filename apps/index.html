@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webアプリ｜高物ポータル</title>
+<meta name="description" content="インストール不要。ブラウザだけで動くシミュレーター、学習ガイド、計測ツール。">
+<meta property="og:title" content="Webアプリ｜高物ポータル">
+<meta property="og:description" content="インストール不要。ブラウザだけで動くシミュレーター、学習ガイド、計測ツール。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-section="apps">
+
+<header class="masthead" id="site-header"></header>
+
+<div class="pagehead">
+  <div class="wrap">
+    <h1>使う ― Webアプリ</h1>
+    <p>インストール不要。ブラウザだけで動くシミュレーター、学習ガイド、計測ツール。</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="news news--inline" id="news" aria-label="更新情報"></section>
+</div>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="filters__row" id="axis-row" role="group" aria-label="種類で絞り込む">
+      <span class="filters__label" aria-hidden="true">分類</span>
+    </div>
+    <div class="filters__row" id="unit-row" role="group" aria-label="単元で絞り込む">
+      <span class="filters__label" aria-hidden="true">単元</span>
+    </div>
+    <p class="filters__status">
+      <span class="count" id="count" role="status">読み込み中…</span>
+      <button type="button" class="textbtn" id="sort">新着順にする</button>
+      <button type="button" class="textbtn" id="clear" hidden>すべて解除</button>
+    </p>
+  </div>
+</div>
+
+<main class="wrap">
+  <h2 class="visually-hidden">一覧</h2>
+  <ul class="grid" id="grid"></ul>
+</main>
+
+<dialog class="qr" id="qr-dialog" aria-labelledby="qr-name">
+  <div class="qr__inner">
+    <h2 id="qr-name"></h2>
+    <p id="qr-url"></p>
+    <div class="qr__code" id="qr-code"></div>
+    <a class="btn btn--ghost" id="qr-full" href="../qr/">投影用に大きく表示</a>
+    <button type="button" class="btn btn--ghost" data-close>とじる</button>
+  </div>
+</dialog>
+
+<footer class="foot" id="site-footer"></footer>
+
+<script type="module" src="../assets/nav.js"></script>
+<script type="module" src="../assets/list.js"></script>
+</body>
+</html>

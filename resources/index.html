@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ツール・資料｜高物ポータル</title>
+<meta name="description" content="高物ポータルで公開しているツールのソースコード、生成AIを使った制作のtips、研究会の発表資料。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-section="resources">
+
+<header class="masthead" id="site-header"></header>
+
+<div class="pagehead">
+  <div class="wrap">
+    <h1>調べる ― ツール・資料</h1>
+    <p>ソースコード、制作のtips、発表資料。</p>
+  </div>
+</div>
+
+<main class="wrap page">
+
+<h2>ソースコード</h2>
+<p>公開しているアプリとツールのソースコードは、すべて GitHub にあります。改変して自校用に作り直していただいて構いません。</p>
+<p><a href="https://github.com/Shin-phys">github.com/Shin-phys</a></p>
+
+<h2>生成AIでツールを作る</h2>
+<p>プログラミングの専門教育を受けていない状態から、生成AIを使ってWebアプリを作ってきました。その過程で分かったことの個人的なメモです。コードを大量に書かせるのは ChatGPT、できたコードを点検させるのは Gemini がうまくいきました。</p>
+
+<h3>まず何を入力するか</h3>
+<p>「こういうソフトを作って」といきなり頼むと、ありきたりなものしか出てきません。先に仕様をAIと相談しながら詰めると、こちらの意図や制約がAI側に積み上がっていきます。そのうえでコードを書かせたほうが、出てくるコードの筋が通り、デバッグと修正にかかる手間が結果的に減ります。</p>
+
+<h3>コードを生成させる</h3>
+<p>仕様が固まってからコードを依頼します。2024年の時点では GPT-4o が200行程度しか出せなかったため Deep Research モードを使っていましたが、GPT-5.2 では音響スペクトルツール（約1,800行）がそのまま出てきました。</p>
+
+<h3>コードを確認する</h3>
+<p>WebアプリはHTMLなので、Googleサイトの埋め込みにHTMLを貼ればその場でプレビューできます。レイアウトの調整は1か所ずつ頼めます。ただしGoogleサイトはマイク入力をブロックするため、GitHubに置いてリンクする方が確実です。音響スペクトルツールをGitHubで公開しているのはそのためです。</p>
+<p>修正は毎回「直した全文」で出してもらっています。部分的な差分は初心者には追いにくいためで、その分は時間がかかります。レイアウトを最初に指定しておくと、やり直しの回数が減ります。</p>
+
+<h2>発表資料</h2>
+<p>福島県高等学校教育研究会理科部会などで使用した資料です。</p>
+
+<table>
+  <thead>
+    <tr><th>資料</th><th>内容</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>波動分野を実験中心に<br><small>R7 実習分科会</small></td>
+      <td>Phyphoxによる固有振動数（倍音）の測定、開管での音波の反射、簡易気柱共鳴装置の製作、自作ウェーブマシン</td>
+    </tr>
+    <tr>
+      <td>物化生地宇宙を貫く実験集<br><small>R6 実習分科会</small></td>
+      <td>抹茶の抽出、自作分光器、ナトリウム光の吸収、光の三原色の自作混色装置</td>
+    </tr>
+    <tr>
+      <td>Phyphoxの音響ストップウォッチを用いた反発係数測定<br><small>R5 高教研物理分科会</small></td>
+      <td>Phyphoxの音響ストップウォッチによる反発係数の測定、聴音ツールによるうなりの測定</td>
+    </tr>
+    <tr>
+      <td>手軽な実験集<br><small>R4 物理分科会</small></td>
+      <td>缶分光器、円運動の測定、Plickers、ペットボトルキャップの顕微鏡アダプタ</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- TODO: 各PDFのリンク先を入れてください（現行サイトではGoogleサイトに直接添付されています） -->
+<p class="todo">PDFのリンクは移行中です。</p>
+
+<h2>このサイトの作り</h2>
+<p>このポータル自体も GitHub Pages で動いています。掲載情報は <code>data/</code> のJSONファイルで管理し、ビルド工程を持たない構成です。同じ仕組みで教材サイトを作りたい方は、リポジトリをご覧ください。</p>
+
+</main>
+
+<footer class="foot" id="site-footer"></footer>
+
+<script type="module" src="../assets/nav.js"></script>
+</body>
+</html>

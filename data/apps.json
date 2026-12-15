@@ -1,0 +1,647 @@
+[
+  {
+    "id": "tracker",
+    "name": "トラッカー",
+    "summary": "撮影した動画から物体の座標データを取り出す",
+    "category": "experiment",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/tracker_PC/",
+    "urlMobile": "https://shin-phys.github.io/tracker_mobile/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-04",
+    "repo": "tracker_PC"
+  },
+  {
+    "id": "movie-analysis",
+    "name": "動画説明用アプリ",
+    "summary": "動画に矢印や角度、手書きの文字を書き込む",
+    "category": "experiment",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/movie_analysis/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-09",
+    "repo": "movie_analysis"
+  },
+  {
+    "id": "drop-launch",
+    "name": "自由落下と投射運動",
+    "summary": "自由落下と斜方投射を撮影して並べ、違いを見る",
+    "category": "experiment",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Drop_Launch_Visualizer/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "guide": true,
+    "added": "2025-09",
+    "repo": "Drop_Launch_Visualizer",
+    "note": "240fpsのスローカメラ（iPhone）推奨"
+  },
+  {
+    "id": "metronome",
+    "name": "メトロノーム",
+    "summary": "等間隔の刻音を出す。測定のタイミング合わせに",
+    "category": "class",
+    "units": [
+      "mechanics",
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/METRONOME/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-05",
+    "repo": "METRONOME"
+  },
+  {
+    "id": "func-gene",
+    "name": "周波数指定の音生成",
+    "summary": "正弦波・うなり・パルス音を自由に作る",
+    "category": "experiment",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/Func_generator/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-05",
+    "repo": "Func_generator"
+  },
+  {
+    "id": "audio-spectrum",
+    "name": "音響スペクトル",
+    "summary": "マイク入力の波形と周波数成分をその場で表示",
+    "category": "experiment",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/Audio-Spectrum/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-05",
+    "repo": "Audio-Spectrum"
+  },
+  {
+    "id": "spectrometer",
+    "name": "分光光度計",
+    "summary": "撮影したスペクトル写真を強度スペクトルに変換",
+    "category": "experiment",
+    "units": [
+      "atom",
+      "chem"
+    ],
+    "url": "https://shin-phys.github.io/vis_spectrometer/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-08",
+    "repo": "vis_spectrometer"
+  },
+  {
+    "id": "vector-guide",
+    "name": "ベクトル作図ガイド",
+    "summary": "位置・変位・速度ベクトルの描き方を練習する",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/vector_vo1/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "stepMode": true,
+    "added": "2025-09",
+    "repo": "vector_vo1"
+  },
+  {
+    "id": "slope-angle",
+    "name": "斜面上の角度ガイド",
+    "summary": "斜面上の物体にはたらく重力の分解を動かして示す",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/angle_on_the_slope/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "stepMode": true,
+    "added": "2025-09",
+    "repo": "angle_on_the_slope"
+  },
+  {
+    "id": "force-arrows",
+    "name": "力の矢印作図アプリ",
+    "summary": "力の矢印の描き方を多くの問題で確認する",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Vector_Force_PreTraining/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-09",
+    "repo": "Vector_Force_PreTraining"
+  },
+  {
+    "id": "vector-breakout",
+    "name": "ベクトル分解タイムアタック",
+    "summary": "三角比による成分分解をタイムアタックで練習",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/trigonometric_functions_pre/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-10",
+    "repo": "trigonometric_functions_pre"
+  },
+  {
+    "id": "energy-timeattack",
+    "name": "力学的エネルギー保存則タイムアタック",
+    "summary": "保存則の立式を選択肢ドリルで反復する",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Kinetic_energy_preworksheet/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-10",
+    "repo": "Kinetic_energy_preworksheet"
+  },
+  {
+    "id": "relative-speed",
+    "name": "のってわかる相対速度",
+    "summary": "視点を乗り換えながら相対速度を体感する",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Relative_speed_animator/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-10",
+    "repo": "Relative_speed_animator"
+  },
+  {
+    "id": "periodic-table",
+    "name": "周期表ゲーム",
+    "summary": "周期表のタイムトライアル。遊びながら覚える",
+    "category": "guide",
+    "units": [
+      "chem"
+    ],
+    "url": "https://shin-phys.github.io/periodic_app/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-06",
+    "repo": "periodic_app"
+  },
+  {
+    "id": "two-body-collision",
+    "name": "2体衝突シミュレーター",
+    "summary": "重心系に乗り換えて衝突の見え方を比べる",
+    "category": "sim",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/two_body_collision/",
+    "urlMobile": "https://shin-phys.github.io/two_body_collision_phone/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "stepMode": true,
+    "added": "2025-06",
+    "repo": "two_body_collision"
+  },
+  {
+    "id": "central-force",
+    "name": "中心力場における運動",
+    "summary": "力の距離依存性を変え、軌道の違いを見る",
+    "category": "sim",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Central_Force/",
+    "urlMobile": "https://shin-phys.github.io/Central_Force_phone/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-07",
+    "repo": "Central_Force",
+    "note": "Desmos版もあります"
+  },
+  {
+    "id": "harmonic-motion",
+    "name": "単振動シミュレーター",
+    "summary": "円運動の投影、初期位相、減衰振動を見比べる",
+    "category": "sim",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/harmonic_motion/",
+    "devices": [
+      "pc"
+    ],
+    "stepMode": true,
+    "added": "2025-11",
+    "repo": "harmonic_motion"
+  },
+  {
+    "id": "aerodrop",
+    "name": "AeroDrop",
+    "summary": "飛行機から落とした物体の軌跡を視点を変えて見る",
+    "category": "sim",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/AeroDrop/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-08",
+    "repo": "AeroDrop"
+  },
+  {
+    "id": "double-pendulum",
+    "name": "二重振り子",
+    "summary": "初期角度をわずかに変え、軌道の分かれ方を見る",
+    "category": "sim",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Double_Pendulum/",
+    "devices": [
+      "pc"
+    ],
+    "added": "2025-08",
+    "repo": "Double_Pendulum"
+  },
+  {
+    "id": "thermodynamics",
+    "name": "熱力学シミュレーター",
+    "summary": "PV図上の状態変化を操作し、分子衝突も確かめる",
+    "category": "sim",
+    "units": [
+      "thermo"
+    ],
+    "url": "https://shin-phys.github.io/thermo_dynamics/",
+    "devices": [
+      "pc"
+    ],
+    "stepMode": true,
+    "added": "2025-11",
+    "repo": "thermo_dynamics",
+    "note": "Textbook／Practice／Reality の3モード"
+  },
+  {
+    "id": "beats",
+    "name": "うなりシミュレーター",
+    "summary": "2つの波が合わさってうなりになる過程を追う",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/beats_simulator/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-07",
+    "repo": "beats_simulator"
+  },
+  {
+    "id": "light-interference",
+    "name": "光の干渉シミュレーター",
+    "summary": "ヤング・回折格子・薄膜などを条件を変えて再現",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/light-interference-sim/",
+    "devices": [
+      "pc"
+    ],
+    "added": "2025-09",
+    "repo": "light-interference-sim"
+  },
+  {
+    "id": "gauss-law",
+    "name": "ガウスの法則",
+    "summary": "単位面積を貫く電気力線の数で逆2乗則を示す",
+    "category": "sim",
+    "units": [
+      "em"
+    ],
+    "url": "https://shin-phys.github.io/Inverse_square_law/",
+    "devices": [
+      "pc"
+    ],
+    "stepMode": true,
+    "added": "2025-11",
+    "repo": "Inverse_square_law"
+  },
+  {
+    "id": "equipotential",
+    "name": "等電位線",
+    "summary": "電荷の配置を変えて等電位線の形を見る",
+    "category": "sim",
+    "units": [
+      "em"
+    ],
+    "url": "https://shin-phys.github.io/equipotential_ines/",
+    "devices": [
+      "pc"
+    ],
+    "added": "2025-11",
+    "repo": "equipotential_ines"
+  },
+  {
+    "id": "lorentz-force",
+    "name": "ローレンツ力による荷電粒子の運動",
+    "summary": "磁場中の荷電粒子がらせんを描く様子を3Dで見る",
+    "category": "sim",
+    "units": [
+      "em"
+    ],
+    "url": "https://www.desmos.com/3d/m5c15jichz",
+    "devices": [
+      "pc"
+    ],
+    "added": "2025-09",
+    "note": "Desmosで作成"
+  },
+  {
+    "id": "ac-circuit",
+    "name": "交流回路シミュレーター",
+    "summary": "交流回路の電圧と電流の位相関係を可視化する",
+    "category": "sim",
+    "units": [
+      "em"
+    ],
+    "url": "https://shin-phys.github.io/ac-circuit-sim/",
+    "devices": [
+      "pc"
+    ],
+    "added": "2025-07",
+    "repo": "ac-circuit-sim"
+  },
+  {
+    "id": "photoelectric",
+    "name": "光電効果",
+    "summary": "ステップ学習のあと、未知金属を実験で突き止める",
+    "category": "sim",
+    "units": [
+      "atom"
+    ],
+    "url": "https://shin-phys.github.io/photoelectric_effect/",
+    "devices": [
+      "pc"
+    ],
+    "stepMode": true,
+    "added": "2025-12",
+    "repo": "photoelectric_effect"
+  },
+  {
+    "id": "count-timer",
+    "name": "カウントダウンタイマー",
+    "summary": "残り時間を大きく表示。授業のテンポを作る",
+    "category": "class",
+    "units": [],
+    "url": "https://shin-phys.github.io/Timer/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2025-04",
+    "repo": "Timer"
+  },
+  {
+    "id": "doppler",
+    "name": "ドップラー効果シミュレーター",
+    "summary": "波面が耳に届くたびに光らせ、振動数の変化を体感する",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/Doppler_effect/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "stepMode": true,
+    "added": "2026-11",
+    "repo": "Doppler_effect"
+  },
+  {
+    "id": "uniform-accel-timeattack",
+    "name": "等加速度運動タイムアタック",
+    "summary": "落体の運動で、3公式のどれを使うかを判断して反復する",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/uniformly_accelerated_motion_preworksheet/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-09",
+    "repo": "uniformly_accelerated_motion_preworksheet"
+  },
+  {
+    "id": "lens-imaging",
+    "name": "幾何光学シミュレーター",
+    "summary": "凸レンズ・凹レンズの作図と像のでき方をステップで追う",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/lens_imaging/",
+    "devices": [
+      "pc"
+    ],
+    "stepMode": true,
+    "added": "2026-12",
+    "repo": "lens_imaging"
+  },
+  {
+    "id": "polarization-lab",
+    "name": "偏光ラボ",
+    "summary": "偏光板の回転角と明るさを同時に記録し、マリュスの法則を確かめる",
+    "category": "experiment",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/polarization-lab/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-12",
+    "repo": "polarization-lab"
+  },
+  {
+    "id": "approx-training",
+    "name": "近トレ（近似式トレーニング）",
+    "summary": "括り出し→展開→次数の判断。入試頻出の近似式を反復する",
+    "category": "guide",
+    "units": [
+      "mechanics",
+      "thermo",
+      "em"
+    ],
+    "url": "https://shin-phys.github.io/approx_training/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-11",
+    "repo": "approx_training"
+  },
+  {
+    "id": "answer-sanity-check",
+    "name": "答えの吟味タイムアタック",
+    "summary": "出てきた式の極限と増減を吟味し、妥当かどうかを即断する",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/answer_sanity_check/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-11",
+    "repo": "answer_sanity_check",
+    "note": "PCではSキー・Fキーで回答できます"
+  },
+  {
+    "id": "inquiry-data-lab",
+    "name": "探究データラボ",
+    "summary": "探究で得たデータの整理・グラフ化・クラス集計を助ける",
+    "category": "experiment",
+    "units": [],
+    "url": "https://shin-phys.github.io/inquiry_data_lab/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-11",
+    "repo": "inquiry_data_lab"
+  },
+  {
+    "id": "motion-graph-sketch",
+    "name": "指で描くグラフ⇄運動",
+    "summary": "指で描いたグラフどおりに物体が動く。描き直して確かめる",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/motion_graph_sketch/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-11",
+    "repo": "motion_graph_sketch"
+  },
+  {
+    "id": "wave-three-views",
+    "name": "波の3つの見方",
+    "summary": "y-x図とy-t図を連動させ、同じ波を別の見方でとらえる",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/wave-three-views/",
+    "devices": [
+      "pc"
+    ],
+    "added": "2026-10",
+    "repo": "wave-three-views"
+  },
+  {
+    "id": "synthesis-speed",
+    "name": "合成速度ラボ",
+    "summary": "速度の合成を、図とベクトルを対応させて確かめる",
+    "category": "guide",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/Synthesis_speed/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-11",
+    "repo": "Synthesis_speed"
+  },
+  {
+    "id": "histogram-acceleration",
+    "name": "測定のばらつきラボ",
+    "summary": "机に置いたスマホの加速度から、ばらつきと正規分布を見る",
+    "category": "experiment",
+    "units": [
+      "mechanics"
+    ],
+    "url": "https://shin-phys.github.io/histogram_acceleration/",
+    "devices": [
+      "mobile"
+    ],
+    "added": "2026-12",
+    "repo": "histogram_acceleration",
+    "note": "phyphox版も同梱。CSV書き出し可"
+  },
+  {
+    "id": "interview-cards",
+    "name": "ペアインタビュー質問カード",
+    "summary": "探究の振り返りで、聞き手が詰まったときに引く質問カード",
+    "category": "class",
+    "units": [],
+    "url": "https://shin-phys.github.io/Interview_cards/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "added": "2026-11",
+    "repo": "Interview_cards",
+    "note": "1回の振り返り／発表の振り返り／総振り返り・テーマ決めに対応"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "spring-period-q",
+    "name": "ばね振動の周期は何で決まる？（問題編）",
+    "summary": "運動のどこが不自然か。理由まで考えてから解答編へ",
+    "units": ["mechanics"],
+    "youtube": "YHdyJIoSi98",
+    "added": "2025-06",
+    "note": "違和感入り実験動画"
+  },
+  {
+    "id": "spring-period-a",
+    "name": "ばね振動の周期は何で決まる？（解答編）",
+    "summary": "問題編で気づけなかった点を、もう一度考え直す",
+    "units": ["mechanics"],
+    "youtube": "FWRxmtGx-HU",
+    "added": "2025-06",
+    "note": "違和感入り実験動画"
+  },
+  {
+    "id": "restitution",
+    "name": "反発係数の違和感",
+    "summary": "弾むたびに高く上がるスーパーボール。力学的エネルギーはどこから",
+    "units": ["mechanics"],
+    "youtube": "W07SqZ2iGiw",
+    "added": "2025-06",
+    "note": "違和感入り実験動画"
+  },
+  {
+    "id": "sodium-flame",
+    "name": "ナトリウムの黒い炎",
+    "summary": "エタノールに溶かした食塩を燃やし、ナトリウムランプで照らす",
+    "units": ["atom", "chem"],
+    "youtube": "2AXiQEGSSRw",
+    "added": "2025-06"
+  },
+  {
+    "id": "refraction",
+    "name": "光の屈折",
+    "summary": "曲がった光を、人がまっすぐ来たと感じる体験",
+    "units": ["wave"],
+    "youtube": "JGrZAJYgj6U",
+    "added": "2025-06"
+  },
+  {
+    "id": "chaos",
+    "name": "カオス系",
+    "summary": "人の手では再現できない運動",
+    "units": ["mechanics"],
+    "youtube": "hYem2vvyxKk",
+    "added": "2025-06",
+    "note": "小ネタ"
+  }
+]

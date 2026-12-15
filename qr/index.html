@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QRコード｜高物ポータル</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<main class="qrpage">
+  <h1 id="qr-name">QRコード</h1>
+  <div id="qr-code"></div>
+  <p id="qr-url"></p>
+  <p><a class="backlink" href="../">← アプリ一覧にもどる</a></p>
+</main>
+
+<script type="module">
+import { qrSvg } from '../assets/qr.js';
+import { dataUrl, root } from '../assets/paths.js';
+
+const id = new URLSearchParams(location.search).get('id') ?? '';
+const safeId = /^[a-z0-9-]+$/.test(id) ? id : '';
+
+const nameEl = document.querySelector('#qr-name');
+const urlEl = document.querySelector('#qr-url');
+const codeEl = document.querySelector('#qr-code');
+
+async function main() {
+  // id の指定がなければポータル自体のQRを出す
+  if (!safeId) {
+    const url = root('./');
+    nameEl.textContent = '高物ポータル';
+    urlEl.textContent = url;
+    codeEl.append(qrSvg(url));
+    document.title = '高物ポータル QRコード';
+    return;
+  }
+
+  try {
+    const files = ['apps.json', 'builds.json'];
+    const lists = await Promise.all(files.map(async (f) => {
+      try { const r = await fetch(dataUrl(f), { cache: 'no-cache' }); return r.ok ? await r.json() : []; }
+      catch { return []; }
+    }));
+    const app = lists.flat().find((a) => a.id === safeId);
+    if (!app || !app.url || app.url.startsWith('TODO')) throw new Error('not found');
+    nameEl.textContent = app.name;
+    urlEl.textContent = app.url;
+    codeEl.append(qrSvg(app.url));
+    document.title = `${app.name} QRコード`;
+  } catch {
+    nameEl.textContent = 'アプリが見つかりません';
+    urlEl.textContent = '';
+  }
+}
+
+main();
+</script>
+</body>
+</html>

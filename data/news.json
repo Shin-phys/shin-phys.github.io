@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-12-15",
+    "type": "new",
+    "section": "apps",
+    "text": "Webアプリを12本追加しました（ドップラー効果、幾何光学、偏光ラボ、近トレ ほか）"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "info",
+    "section": "site",
+    "text": "サイトをGitHub Pagesへ移しました。ブックマークの変更をお願いします"
+  },
+  {
+    "date": "2025-12-01",
+    "type": "new",
+    "section": "apps",
+    "id": "photoelectric",
+    "text": "光電効果シミュレーターを追加しました"
+  },
+  {
+    "date": "2025-11-01",
+    "type": "new",
+    "section": "apps",
+    "id": "harmonic-motion",
+    "text": "単振動シミュレーターを追加しました"
+  },
+  {
+    "date": "2025-11-01",
+    "type": "new",
+    "section": "apps",
+    "id": "thermodynamics",
+    "text": "熱力学シミュレーターを追加しました"
+  },
+  {
+    "date": "2025-10-01",
+    "type": "new",
+    "section": "make",
+    "id": "water-pressure",
+    "text": "水圧測定装置を試作中です"
+  }
+]

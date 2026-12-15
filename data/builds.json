@@ -1,0 +1,74 @@
+[
+  {
+    "id": "digital-timer",
+    "name": "デジタル記録タイマー",
+    "summary": "約20msごとに距離を測り、x-t図とv-t図をその場で表示",
+    "kind": "mcu",
+    "units": ["mechanics"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/esp32_iotm/distance_sensor_manual",
+    "added": "2025-08",
+    "note": "ESP32 ＋ VL53L0X 赤外線レーザー距離センサー"
+  },
+  {
+    "id": "thermometer",
+    "name": "温度測定装置",
+    "summary": "1秒ごとに温度を測ってグラフ化。2点同時測定にも対応",
+    "kind": "mcu",
+    "units": ["thermo"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/esp32_iotm/temperature_manual",
+    "added": "2025-08",
+    "note": "ESP32 ＋ MAX31855 ＋ 熱電対"
+  },
+  {
+    "id": "water-pressure",
+    "name": "水圧測定装置",
+    "summary": "2つのセンサーで、圧力差が深さによらず一定なことを示す",
+    "kind": "mcu",
+    "units": ["mechanics"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/esp32_iotm/water-pres",
+    "added": "2025-10",
+    "status": "開発中",
+    "note": "ESP32 ＋ 圧力センサー"
+  },
+  {
+    "id": "free-fall-timer",
+    "name": "自由落下時間測定装置",
+    "summary": "電磁石で鉄球を保持し、放した瞬間から着地音までを計測",
+    "kind": "mcu",
+    "units": ["mechanics"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/esp32_iotm/free_fall_timer",
+    "added": "2025-10",
+    "status": "開発中",
+    "note": "ESP32 ＋ コンデンサマイク"
+  },
+  {
+    "id": "wave-machine",
+    "name": "生徒実験用ウェーブマシン",
+    "summary": "製作5分。班ごとに配って波の伝わり方を観察する",
+    "kind": "cheap",
+    "units": ["wave"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/low_cost",
+    "youtube": "JGrZAJYgj6U",
+    "time": "製作5分",
+    "added": "2025-07"
+  },
+  {
+    "id": "refraction-case",
+    "name": "ガラス不要の屈折実験",
+    "summary": "魚の観察ケースと水だけで屈折を見せる",
+    "kind": "cheap",
+    "units": ["wave"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/low_cost",
+    "youtube": "xIVyXsUO4g4",
+    "added": "2025-07"
+  },
+  {
+    "id": "rgb-mixing",
+    "name": "光の三原色の混色",
+    "summary": "簡単な工作で、三原色と青色LEDの価値を示す",
+    "kind": "cheap",
+    "units": ["wave"],
+    "url": "https://sites.google.com/fcs.ed.jp/shin-phys/diy_experiments/low_cost",
+    "added": "2025-07"
+  }
+]
