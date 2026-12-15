@@ -22,6 +22,15 @@ export const KINDS = [
   { key: 'mcu',   label: 'マイコン計測', short: 'マイコン' },
 ];
 
+// 特長による絞り込み。説明文はフィルタ欄とカードのタグに出る。
+export const FEATURES = [
+  {
+    key: 'stepMode',
+    label: 'ステップ学習',
+    desc: '解説ガイド付きシミュレーションで、その単元の理解を促進します',
+  },
+];
+
 export const DEVICES = [
   { key: 'pc',     label: 'PC' },
   { key: 'mobile', label: 'スマホ' },
@@ -33,6 +42,7 @@ export const CATEGORY_MAP = toMap(CATEGORIES);
 export const UNIT_MAP = toMap(UNITS);
 export const DEVICE_MAP = toMap(DEVICES);
 export const KIND_MAP = toMap(KINDS);
+export const FEATURE_MAP = toMap(FEATURES);
 
 // セクションごとの「分類軸」。filter.js と portal.js が参照する。
 export const AXES = {

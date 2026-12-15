@@ -1,7 +1,7 @@
 // 一覧ページ（使う・作る・見る）の共通処理。
 // ページ側は <body data-section="apps"> を書き、このモジュールを読み込むだけでよい。
 
-import { UNITS, AXES } from './labels.js';
+import { UNITS, AXES, FEATURES } from './labels.js';
 import { SECTION_MAP } from './sections.js';
 import { dataUrl, root } from './paths.js';
 import { renderGrid, notice } from './render.js';
@@ -22,6 +22,7 @@ const clearBtn = $('#clear');
 const sortBtn = $('#sort');
 const axisRow = $('#axis-row');
 const unitRow = $('#unit-row');
+const featureRow = $('#feature-row');
 const dialog = $('#qr-dialog');
 
 let items = [];
@@ -33,6 +34,7 @@ function chip(kindName, item) {
   b.dataset.kind = kindName;
   b.dataset.key = item.key;
   b.textContent = item.label;
+  if (item.desc) b.title = item.desc;
   b.setAttribute('aria-pressed', 'false');
   return b;
 }
@@ -46,11 +48,21 @@ function buildChips() {
     axisRow.remove();
   }
   unitRow.append(...UNITS.map((u) => chip('unit', u)));
+
+  // 特長の行は、そのセクションに該当アプリがあるときだけ出す（後述の update で判定）
+  if (featureRow) {
+    featureRow.append(...FEATURES.map((f) => chip('feature', f)));
+    const note = document.createElement('p');
+    note.className = 'filters__note';
+    note.textContent = FEATURES.map((f) => `${f.label}＝${f.desc}`).join(' / ');
+    featureRow.after(note);
+  }
 }
 
 function syncChips() {
   for (const b of document.querySelectorAll('.chip')) {
-    const set = b.dataset.kind === 'unit' ? f.state.units : f.state.axis;
+    const k = b.dataset.kind;
+    const set = k === 'unit' ? f.state.units : k === 'feature' ? f.state.features : f.state.axis;
     b.setAttribute('aria-pressed', set.has(b.dataset.key) ? 'true' : 'false');
   }
   sortBtn.textContent = f.state.sort === 'new' ? '既定の順にもどす' : '新着順にする';
@@ -181,6 +193,12 @@ async function main() {
     notice(grid, '<p>このセクションはまだ準備中です。</p>');
     countEl.textContent = '0本';
     return;
+  }
+
+  // 該当アプリが1本も無いセクションでは、特長の行ごと隠す
+  if (featureRow && !FEATURES.some((ft) => items.some((it) => it[ft.key]))) {
+    featureRow.nextElementSibling?.remove();
+    featureRow.remove();
   }
 
   update();

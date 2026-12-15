@@ -415,6 +415,17 @@ a { color: var(--accent); }
 .chip--cat[data-key="experiment"] { --chip-on: var(--cat-experiment); }
 .chip--cat[data-key="class"]      { --chip-on: var(--cat-class); }
 
+.filters__note {
+  margin: 2px 0 0 calc(3.6em + 8px);
+  font-size: .76rem;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+
+@media (max-width: 560px) {
+  .filters__note { margin-left: 0; }
+}
+
 .filters__status {
   display: flex;
   flex-wrap: wrap;

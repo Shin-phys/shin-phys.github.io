@@ -1,6 +1,6 @@
 // カードの組み立て。Webアプリ・自作教材・実験動画の3種類に対応する。
 
-import { unitLabel, AXES } from './labels.js';
+import { unitLabel, AXES, FEATURE_MAP } from './labels.js';
 import { root } from './paths.js';
 
 const TODO = 'TODO';
@@ -113,10 +113,11 @@ function tagList(item, kind) {
   const tags = document.createElement('div');
   tags.className = 'card__tags';
 
-  const add = (text, cls = 'tag') => {
+  const add = (text, cls = 'tag', title = null) => {
     const el = document.createElement('span');
     el.className = cls;
     el.textContent = text;
+    if (title) el.title = title;
     tags.append(el);
   };
 
@@ -125,7 +126,9 @@ function tagList(item, kind) {
   if (kind === 'app') {
     const d = item.devices ?? [];
     add(d.includes('pc') && d.includes('mobile') ? 'PC・スマホ' : d.includes('mobile') ? 'スマホ' : 'PC');
-    if (item.stepMode) add('ステップ学習', 'tag tag--step');
+    if (item.stepMode) {
+      add('ステップ学習', 'tag tag--step', FEATURE_MAP.stepMode?.desc);
+    }
   }
 
   if (kind === 'build') {
