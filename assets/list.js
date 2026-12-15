@@ -49,14 +49,9 @@ function buildChips() {
   }
   unitRow.append(...UNITS.map((u) => chip('unit', u)));
 
-  // 特長の行は、そのセクションに該当アプリがあるときだけ出す（後述の update で判定）
-  if (featureRow) {
-    featureRow.append(...FEATURES.map((f) => chip('feature', f)));
-    const note = document.createElement('p');
-    note.className = 'filters__note';
-    note.textContent = FEATURES.map((f) => `${f.label}＝${f.desc}`).join(' / ');
-    featureRow.after(note);
-  }
+  // 特長の行は、そのセクションに該当アプリがあるときだけ出す（下の main で判定）
+  // 意味の説明はページ冒頭のリード文に置いてあるので、ここには出さない
+  if (featureRow) featureRow.append(...FEATURES.map((f) => chip('feature', f)));
 }
 
 function syncChips() {
@@ -197,7 +192,6 @@ async function main() {
 
   // 該当アプリが1本も無いセクションでは、特長の行ごと隠す
   if (featureRow && !FEATURES.some((ft) => items.some((it) => it[ft.key]))) {
-    featureRow.nextElementSibling?.remove();
     featureRow.remove();
   }
 
