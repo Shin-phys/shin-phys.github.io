@@ -486,7 +486,7 @@
   },
   {
     "id": "polarization-lab",
-    "name": "旋光計",
+    "name": "偏光ラボ",
     "summary": "スマホ2台（光源とカメラ）で黒紙で包んだスクリュー管2本（ブランクと試料）の同時測定から位相のずれを測定します。",
     "category": "experiment",
     "units": [
