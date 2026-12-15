@@ -470,22 +470,6 @@
     "repo": "Doppler_effect"
   },
   {
-    "id": "uniform-accel-timeattack",
-    "name": "等加速度運動タイムアタック",
-    "summary": "落体の運動で、3公式のどれを使うかを判断して反復する",
-    "category": "guide",
-    "units": [
-      "mechanics"
-    ],
-    "url": "https://shin-phys.github.io/uniformly_accelerated_motion_preworksheet/",
-    "devices": [
-      "pc",
-      "mobile"
-    ],
-    "added": "2026-09",
-    "repo": "uniformly_accelerated_motion_preworksheet"
-  },
-  {
     "id": "lens-imaging",
     "name": "幾何光学シミュレーター",
     "summary": "凸レンズ・凹レンズの作図と像のでき方をステップで追う",
