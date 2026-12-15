@@ -2,7 +2,7 @@
   {
     "id": "tracker",
     "name": "トラッカー",
-    "summary": "撮影した動画から物体の座標データを取り出す",
+    "summary": "スマホで撮った動画から座標データを抽出します",
     "category": "experiment",
     "units": [
       "mechanics"
@@ -19,7 +19,7 @@
   {
     "id": "movie-analysis",
     "name": "動画説明用アプリ",
-    "summary": "動画に矢印や角度、手書きの文字を書き込む",
+    "summary": "動画に矢印や角度、手書きの文字を書き込みます",
     "category": "experiment",
     "units": [
       "mechanics"
@@ -35,7 +35,7 @@
   {
     "id": "drop-launch",
     "name": "自由落下と投射運動",
-    "summary": "自由落下と斜方投射を撮影して並べ、違いを見る",
+    "summary": "固定したスマホで撮った自由落下と投射運動を解析します",
     "category": "experiment",
     "units": [
       "mechanics"
@@ -53,7 +53,7 @@
   {
     "id": "metronome",
     "name": "メトロノーム",
-    "summary": "等間隔の刻音を出す。測定のタイミング合わせに",
+    "summary": "物理実験用のメトロノームです",
     "category": "class",
     "units": [
       "mechanics",
@@ -70,7 +70,7 @@
   {
     "id": "func-gene",
     "name": "周波数指定の音生成",
-    "summary": "正弦波・うなり・パルス音を自由に作る",
+    "summary": "指定した周波数の音、うなり、パルスを作ります",
     "category": "experiment",
     "units": [
       "wave"
@@ -86,7 +86,7 @@
   {
     "id": "audio-spectrum",
     "name": "音響スペクトル",
-    "summary": "マイク入力の波形と周波数成分をその場で表示",
+    "summary": "マイク入力を波形と周波数スペクトルでリアルタイム表示します",
     "category": "experiment",
     "units": [
       "wave"
@@ -102,7 +102,7 @@
   {
     "id": "spectrometer",
     "name": "分光光度計",
-    "summary": "撮影したスペクトル写真を強度スペクトルに変換",
+    "summary": "スマホで撮ったスペクトル写真を強度スペクトルに変換します",
     "category": "experiment",
     "units": [
       "atom",
@@ -119,7 +119,7 @@
   {
     "id": "vector-guide",
     "name": "ベクトル作図ガイド",
-    "summary": "位置・変位・速度ベクトルの描き方を練習する",
+    "summary": "位置・変位・速度ベクトルの作図を練習します",
     "category": "guide",
     "units": [
       "mechanics"
@@ -136,7 +136,7 @@
   {
     "id": "slope-angle",
     "name": "斜面上の角度ガイド",
-    "summary": "斜面上の物体にはたらく重力の分解を動かして示す",
+    "summary": "斜面上の重力の分解を動かしながら示します",
     "category": "guide",
     "units": [
       "mechanics"
@@ -153,7 +153,7 @@
   {
     "id": "force-arrows",
     "name": "力の矢印作図アプリ",
-    "summary": "力の矢印の描き方を多くの問題で確認する",
+    "summary": "たくさんの問題で力の矢印の描き方を練習します",
     "category": "guide",
     "units": [
       "mechanics"
@@ -169,7 +169,7 @@
   {
     "id": "vector-breakout",
     "name": "ベクトル分解タイムアタック",
-    "summary": "三角比による成分分解をタイムアタックで練習",
+    "summary": "ベクトルの分解をタイムアタックで練習します",
     "category": "guide",
     "units": [
       "mechanics"
@@ -185,7 +185,7 @@
   {
     "id": "energy-timeattack",
     "name": "力学的エネルギー保存則タイムアタック",
-    "summary": "保存則の立式を選択肢ドリルで反復する",
+    "summary": "力学的エネルギー保存則の選択式ドリルです",
     "category": "guide",
     "units": [
       "mechanics"
@@ -201,7 +201,7 @@
   {
     "id": "relative-speed",
     "name": "のってわかる相対速度",
-    "summary": "視点を乗り換えながら相対速度を体感する",
+    "summary": "いろいろな視点から相対速度を体感します",
     "category": "guide",
     "units": [
       "mechanics"
@@ -217,7 +217,7 @@
   {
     "id": "periodic-table",
     "name": "周期表ゲーム",
-    "summary": "周期表のタイムトライアル。遊びながら覚える",
+    "summary": "周期表のタイムトライアルです",
     "category": "guide",
     "units": [
       "chem"
@@ -233,7 +233,7 @@
   {
     "id": "two-body-collision",
     "name": "2体衝突シミュレーター",
-    "summary": "重心系に乗り換えて衝突の見え方を比べる",
+    "summary": "重心系で衝突をシミュレートします",
     "category": "sim",
     "units": [
       "mechanics"
@@ -251,7 +251,7 @@
   {
     "id": "central-force",
     "name": "中心力場における運動",
-    "summary": "力の距離依存性を変え、軌道の違いを見る",
+    "summary": "逆2乗則以外の力がはたらくときの運動を示します",
     "category": "sim",
     "units": [
       "mechanics"
@@ -269,7 +269,7 @@
   {
     "id": "harmonic-motion",
     "name": "単振動シミュレーター",
-    "summary": "円運動の投影、初期位相、減衰振動を見比べる",
+    "summary": "円運動の投影、初期位相、位相の比較、減衰するばねを扱います",
     "category": "sim",
     "units": [
       "mechanics"
@@ -285,7 +285,7 @@
   {
     "id": "aerodrop",
     "name": "AeroDrop",
-    "summary": "飛行機から落とした物体の軌跡を視点を変えて見る",
+    "summary": "飛行機から物を落とすとどうなるかを示します",
     "category": "sim",
     "units": [
       "mechanics"
@@ -301,7 +301,7 @@
   {
     "id": "double-pendulum",
     "name": "二重振り子",
-    "summary": "初期角度をわずかに変え、軌道の分かれ方を見る",
+    "summary": "最大50個の振り子で二重振り子をシミュレートします",
     "category": "sim",
     "units": [
       "mechanics"
@@ -316,7 +316,7 @@
   {
     "id": "thermodynamics",
     "name": "熱力学シミュレーター",
-    "summary": "PV図上の状態変化を操作し、分子衝突も確かめる",
+    "summary": "PV図の操作と作成、気体の衝突による圧力を扱います",
     "category": "sim",
     "units": [
       "thermo"
@@ -333,7 +333,7 @@
   {
     "id": "beats",
     "name": "うなりシミュレーター",
-    "summary": "2つの波が合わさってうなりになる過程を追う",
+    "summary": "元の波形がうなりの波形になる過程を可視化します",
     "category": "sim",
     "units": [
       "wave"
@@ -349,7 +349,7 @@
   {
     "id": "light-interference",
     "name": "光の干渉シミュレーター",
-    "summary": "ヤング・回折格子・薄膜などを条件を変えて再現",
+    "summary": "条件を変えながら、さまざまな干渉現象をシミュレートします",
     "category": "sim",
     "units": [
       "wave"
@@ -364,7 +364,7 @@
   {
     "id": "gauss-law",
     "name": "ガウスの法則",
-    "summary": "単位面積を貫く電気力線の数で逆2乗則を示す",
+    "summary": "電気力線の密度で、電場の逆2乗則を示します",
     "category": "sim",
     "units": [
       "em"
@@ -380,7 +380,7 @@
   {
     "id": "equipotential",
     "name": "等電位線",
-    "summary": "電荷の配置を変えて等電位線の形を見る",
+    "summary": "等電位線をシミュレートします",
     "category": "sim",
     "units": [
       "em"
@@ -395,7 +395,7 @@
   {
     "id": "lorentz-force",
     "name": "ローレンツ力による荷電粒子の運動",
-    "summary": "磁場中の荷電粒子がらせんを描く様子を3Dで見る",
+    "summary": "ローレンツ力による荷電粒子のらせん運動を示します",
     "category": "sim",
     "units": [
       "em"
@@ -410,7 +410,7 @@
   {
     "id": "ac-circuit",
     "name": "交流回路シミュレーター",
-    "summary": "交流回路の電圧と電流の位相関係を可視化する",
+    "summary": "交流回路の位相を可視化します",
     "category": "sim",
     "units": [
       "em"
@@ -425,7 +425,7 @@
   {
     "id": "photoelectric",
     "name": "光電効果",
-    "summary": "ステップ学習のあと、未知金属を実験で突き止める",
+    "summary": "ステップ学習のあと、パラメータを変えて未知の金属を特定します",
     "category": "sim",
     "units": [
       "atom"
@@ -441,7 +441,7 @@
   {
     "id": "count-timer",
     "name": "カウントダウンタイマー",
-    "summary": "残り時間を大きく表示。授業のテンポを作る",
+    "summary": "実験や演習で使う、大きく表示されるタイマーとストップウォッチです",
     "category": "class",
     "units": [],
     "url": "https://shin-phys.github.io/Timer/",
@@ -455,7 +455,7 @@
   {
     "id": "doppler",
     "name": "ドップラー効果シミュレーター",
-    "summary": "波面が耳に届くたびに光らせ、振動数の変化を体感する",
+    "summary": "シミュレーションと解説でドップラー効果を学びます",
     "category": "sim",
     "units": [
       "wave"
@@ -522,7 +522,7 @@
   {
     "id": "answer-sanity-check",
     "name": "答えの吟味タイムアタック",
-    "summary": "出てきた式の極限と増減を吟味し、妥当かどうかを即断する",
+    "summary": "単位や極限から答えを吟味する練習をします",
     "category": "guide",
     "units": [
       "mechanics"
@@ -539,7 +539,7 @@
   {
     "id": "inquiry-data-lab",
     "name": "探究データラボ",
-    "summary": "探究で得たデータの整理・グラフ化・クラス集計を助ける",
+    "summary": "データの軸を変換し、どの組み合わせで直線になるか探します",
     "category": "experiment",
     "units": [],
     "url": "https://shin-phys.github.io/inquiry_data_lab/",
@@ -553,7 +553,7 @@
   {
     "id": "motion-graph-sketch",
     "name": "指で描くグラフ⇄運動",
-    "summary": "指で描いたグラフどおりに物体が動く。描き直して確かめる",
+    "summary": "手で描いたグラフのとおりに台車が動きます",
     "category": "guide",
     "units": [
       "mechanics"
@@ -569,7 +569,7 @@
   {
     "id": "wave-three-views",
     "name": "波の3つの見方",
-    "summary": "y-x図とy-t図を連動させ、同じ波を別の見方でとらえる",
+    "summary": "y-x図とy-t図の変換を練習します",
     "category": "sim",
     "units": [
       "wave"
@@ -584,7 +584,7 @@
   {
     "id": "synthesis-speed",
     "name": "合成速度ラボ",
-    "summary": "速度の合成を、図とベクトルを対応させて確かめる",
+    "summary": "川と船の速さを設定し、合成速度を可視化します",
     "category": "guide",
     "units": [
       "mechanics"
@@ -616,7 +616,7 @@
   {
     "id": "interview-cards",
     "name": "ペアインタビュー質問カード",
-    "summary": "探究の振り返りで、聞き手が詰まったときに引く質問カード",
+    "summary": "探究の振り返りや、志望理由書を書くときに使うインタビューカードです",
     "category": "class",
     "units": [],
     "url": "https://shin-phys.github.io/Interview_cards/",
