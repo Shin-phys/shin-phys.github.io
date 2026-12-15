@@ -49,15 +49,33 @@ function thumbMedia(item, accentKey) {
   // 画像が無ければ色のプレースホルダに差し替える
   // （src は listener を付けてから設定する。キャッシュ済みの404だと先に error が飛ぶため）
   img.addEventListener('error', () => {
+    const slot = img.parentElement ?? media;   // リンクで包んでいればその中に入れる
     img.remove();
     const ph = document.createElement('div');
     ph.className = 'card__ph';
     ph.innerHTML = `<b>${item.badgeShort ?? ''}</b><span>NO IMAGE</span>`;
-    media.prepend(ph);
+    slot.prepend(ph);
   }, { once: true });
 
   img.src = src;
-  media.append(img);
+
+  // サムネイル全体をアプリへのリンクにする。
+  // 「ひらく」ボタンと同じ行き先なので、キーボードと読み上げでは飛ばす
+  // （Tabが1枚のカードで2回止まらないように）。
+  if (!isTodo(item.url)) {
+    const link = document.createElement('a');
+    link.className = 'card__link';
+    link.href = item.url;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.tabIndex = -1;
+    link.setAttribute('aria-hidden', 'true');
+    link.append(img);
+    media.append(link);
+    media.dataset.linked = 'true';
+  } else {
+    media.append(img);
+  }
 
   if (item.clip) {
     const video = document.createElement('video');

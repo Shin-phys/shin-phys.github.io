@@ -489,8 +489,31 @@ main { padding-block: 28px 56px; }
   display: block;
 }
 
-.card__media video { position: absolute; inset: 0; opacity: 0; transition: opacity .2s; }
+.card__media video {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity .2s;
+  pointer-events: none;      /* 下のリンクを押せるように */
+}
 .card__media.is-playing video { opacity: 1; }
+
+/* サムネイル全体をアプリへのリンクにする */
+.card__link {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.card__link img { transition: transform .22s ease; }
+.card:hover .card__link img { transform: scale(1.03); }
+
+.card__media[data-linked] { cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card__link img { transition: none; }
+  .card:hover .card__link img { transform: none; }
+}
 
 /* 画像がないときのプレースホルダ */
 .card__ph {

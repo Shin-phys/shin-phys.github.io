@@ -114,14 +114,8 @@ function wireClips() {
     if (media === playing && !media.contains(e.relatedTarget)) stopClip();
   });
 
-  grid.addEventListener('click', (e) => {
-    if (reduce.matches || fine.matches) return;
-    if (e.target.closest('a, button')) return;
-    const media = e.target.closest('.card__media[data-has-clip]');
-    if (!media) return;
-    if (media === playing) stopClip();
-    else startClip(media);
-  });
+  // サムネイルはアプリへのリンクなので、タップでの再生は行わない。
+  // 動くサムネイルはPCのホバーのときだけ再生する。
 }
 
 /* ---------- QR ---------- */
