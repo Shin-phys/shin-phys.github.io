@@ -566,9 +566,27 @@
     "repo": "motion_graph_sketch"
   },
   {
+    "id": "wave-three-views-learn",
+    "name": "波の3つの見方（学ぶ版）",
+    "summary": "動くサンプルで、y-x図とy-t図の行き来をステップで学べます",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/wave-three-views/learn/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "stepMode": true,
+    "added": "2026-12",
+    "repo": "wave-three-views",
+    "note": "はじめての人はこちらから。練習問題つき"
+  },
+  {
     "id": "wave-three-views",
-    "name": "波の3つの見方",
-    "summary": "y-x図とy-t図を行き来する練習ができます",
+    "name": "波の3つの見方（探究版）",
+    "summary": "自分で撮った波の動画や手描きの連番から、y-t図を作って調べます",
     "category": "sim",
     "units": [
       "wave"
@@ -578,7 +596,8 @@
       "pc"
     ],
     "added": "2026-10",
-    "repo": "wave-three-views"
+    "repo": "wave-three-views",
+    "note": "学ぶ版のあとに使うのがおすすめ"
   },
   {
     "id": "synthesis-speed",
