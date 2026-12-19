@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "type": "new",
+    "section": "apps",
+    "id": "hold-accel-ar",
+    "text": "「持って動かす（加速度スタンプAR）」を追加しました（円・往復の加速度を動いた場所に残してARで見る）"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "new",
+    "section": "apps",
+    "id": "accel-ar",
+    "text": "「スマホの加速度AR」を追加しました（動かしたスマホの加速度をカメラ映像に矢印で重ねる）"
+  },
+  {
     "date": "2026-12-17",
     "type": "new",
     "section": "apps",
