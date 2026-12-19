@@ -676,5 +676,23 @@
     "added": "2026-12",
     "repo": "AR_3D_vector",
     "note": "見かけの重力 g−a・矢印の先端の跡・画像の保存つき"
+  },
+  {
+    "id": "wave-equation",
+    "name": "正弦波の式導出シミュレーター",
+    "summary": "関数を打ち込みながら、進行波の式を17の問いで自分で組み立てる",
+    "category": "sim",
+    "units": [
+      "wave"
+    ],
+    "url": "https://shin-phys.github.io/wave_mission/",
+    "devices": [
+      "pc",
+      "mobile"
+    ],
+    "stepMode": true,
+    "added": "2026-12",
+    "repo": "wave_mission",
+    "note": "問い2でy-t図を紙にかきます"
   }
 ]
